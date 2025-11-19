@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Securite mot de pass</title>
+</head>
+<body>
+    <script>
+        // 1. Déclaration des variables
+        let motDePasse = "pass";  // Tu peux changer pour tester
+        let resultatValidation = true;      // Booléen initialisé à true
+        
+        // 2. Vérification 1 : Longueur du mot de passe
+        if (motDePasse.length < 8) {
+            console.log("Erreur : Le mot de passe est trop court.");
+            resultatValidation = false; // affectation
+        }
+        
+        // 3. Vérification 2 : Contient au moins un chiffre
+        // Méthode regex simple : /[0-9]/ teste s'il y a un chiffre
+        if (!/[0-9]/.test(motDePasse)) {
+            console.log("Erreur : Le mot de passe doit contenir au moins un chiffre.");
+            resultatValidation = false;
+        }
+        
+        // 4. Vérification 3 : Mot de passe interdit
+        if (motDePasse === "password") {
+            console.log("Erreur : Ce mot de passe est interdit.");
+            resultatValidation = false;
+        }
+        
+        // 5. Structure de contrôle finale
+        if (resultatValidation === true) {
+            console.log("Succès : Le mot de passe est sécurisé et validé.");
+        } else {
+            console.log("Échec : Veuillez revoir votre mot de passe pour corriger les erreurs ci-dessus.");
+        }
+
+    </script>
+</body>
+</html>

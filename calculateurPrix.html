@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATEUR DE  PRIX</title>
+</head>
+<body>
+    <script>
+        //Declaration des variables
+        let nomArticle = "Clavier Mécanique";
+        let prixUnitaire = 5000;
+        let quantite = 3;
+        let clientFidel = true;
+        let prixTotalApresReduction = 0;
+        const tauxReduction = 0.1;
+        
+        // Calcul du prix unitaire
+        let prixTotal = prixUnitaire*quantite;
+        // Affiche du prix
+        console.log("Le prix total est :", prixTotal);
+        
+        //Si clientFidel est true ou false
+        if (clientFidel==true) {
+            console.log(clientFidel);
+        }else{
+            console.log(clientFidel);
+        }
+        
+        //Reduction du prix
+        if (clientFidel && prixTotal > 2000) {
+            prixTotalApresReduction = prixUnitaire*quantite*(1-tauxReduction);
+            console.log("Prix total avec reduction est :", prixTotalApresReduction);
+        }else{
+            prixTotal = prixUnitaire*quantite;
+            console.log("Prix total sans reduction est : ", prixTotal);
+        }
+        
+        //ffichez un message final dans la console
+        console.log(`La commande ${nomArticle} x ${quantite} par le client ${clientFidel ? "Fidel":"Non fidel"} s'elève à ${prixTotalApresReduction} FG`);
+        
+        
+    </script>
+</body>
+</html>
