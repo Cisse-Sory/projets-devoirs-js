@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 3</title>
+</head>
+<body>
+    <!-- Le js -->
+    <script>
+        //  Declaration des variables
+        let prixBrut = 11.6789;
+        let tauxTVA = "19.6";
+        //  Partie A: Formatage prixBrut
+        let prixFormate = prixBrut.toFixed(2);
+        console.log(prixFormate);
+        
+        //Partie B: Conversion de tauxTVA en nombre entier sans decimal
+        let TauxTVAEntier = parseInt(tauxTVA);
+        console.log(TauxTVAEntier);
+        //Defi: Verication si tva est eniter ou pas
+        let verifTVA = Number.isInteger(TauxTVAEntier);
+        console.log(verifTVA);
+    </script>
+</body>
+</html>

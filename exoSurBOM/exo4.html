@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exo 4</title>
+  </head>
+  <body>
+    <!-- Le js -->
+    <script>
+      //a.Declaration du tableau d'objet
+      const utilisateurs = [
+          {nom:'Cissé', age: 25},
+          {nom:'Condé', age: 28},
+          {nom:'Keita', age: 33},
+      ];
+
+      //b.Parcours
+      utilisateurs.forEach(user => {
+          console.log(`${user.nom} a ${user.age}`);
+
+      });
+
+      //C.filtration
+      const age30Plus = utilisateurs.filter(user => user.age >= 30);
+      console.log("Les utilisateurs dont l'age est supérieur ou égal à 30 ans sont: \n",age30Plus);
+      
+      //Parti C (Tri)
+      const usersTries = [utilisateurs].sort((n, m) => n.age - m.age);
+      console.log(usersTries);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 3</title>
+</head>
+<body>
+    <div id="info-scroll" style="position: fixed;top: 10px;"></div>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br>
+    
+    <script>
+        let scrollInfo = document.getElementById('info-scroll');
+        
+        //Evenement de type scroll
+        window.addEventListener("scroll", function(){
+            //Position verticale du defilement
+            let position = window.scrollY;
+            scrollInfo.style.backgroundColor = "#156c3c";
+            scrollInfo.style.padding = "10px";
+            scrollInfo.style.color = "white";
+            scrollInfo.style.borderRadius = "5px";
+            scrollInfo.style.fontWeight = "bold";
+            //mise a jour de la boite div
+            scrollInfo.textContent = "Positon de défilement :"+ position + "px";
+        })
+    </script>
+</body>
+</html>

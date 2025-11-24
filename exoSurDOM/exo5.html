@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 5</title>
+</head>
+<body>
+    <div class="boite-couleur rouge">couleur</div>
+    <div class="boite-couleur jaune">couleur</div>
+    <div class="boite-couleur bleu">couleur</div>
+    
+    <!-- Le js -->
+    <script>
+        const boites = document.querySelectorAll('.boite-couleur');
+        boites.forEach((boite, compteur) => {
+            //evenement de click sur chaque boite
+            boite.addEventListener('click', () => {
+                console.log(`Vous avez cliqué sur la boîte n° ${compteur}`);
+                boites.forEach((couleur,i) => {
+                    if (i === compteur) {
+                        couleur.style.backgroundColor = "red";
+                    } else {
+                        couleur.style.backgroundColor = "lightgray";
+                    }
+                });
+            });
+        
+        })
+    </script>
+</body>
+</html>

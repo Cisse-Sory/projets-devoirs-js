@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 5</title>
+</head>
+<body>
+    
+    <!-- Le js -->
+    <script>
+        //a.Definition de l'objet
+        const voiture = { marque: 'Renaul',
+                          couleur: 'bleu',
+                          annee: 2020
+                        };
+        
+        //b.Partie A (Inspection)
+        //i.Affichage des cles
+        let afficherKeys = Object.keys(voiture);
+        console.log(afficherKeys);
+        // console.log(Object.keys(voiture));
+        
+        //ii.Affichage des valeur du tableau
+        const afficherValues = Object.values(voiture);
+        console.log(afficherValues);
+        
+        //iii.Affichage tableau paires
+        const afficherPaires = Object.entries(voiture);
+        console.log(afficherPaires);
+        // console.log(Object.entries(voiture));
+        
+        //c.Partie B(Copie-Defi) Operateur spread...
+        const voitureRouge = {...voiture, couleur:'rouge'}
+        console.log(voitureRouge);
+        
+    </script>
+</body>
+</html>

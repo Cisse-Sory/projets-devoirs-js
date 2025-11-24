@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 4</title>
+</head>
+<body>
+    <form id="formulaire-contact">
+        <label for="prenom">Prénom</label>
+        <input type="text" id="prenom">
+        <button type="submit">Envoyer</button>
+    </form>
+    
+    
+    <!-- Le js -->
+    <script>
+        //PARTIE A
+        //selection du formulaire
+        let selectForm = document.getElementById('formulaire-contact');
+        selectForm.addEventListener("submit", function(event){
+            //Empecher le chargement de la page
+            event.preventDefault();
+            
+            //Control du champ prenom
+            let prenom = document.getElementById('prenom').value;
+            if (prenom.trim() === "") {
+                alert("Le prenom est obligatoire !");
+            }else{
+                console.log('Formulaire validé (mais non envoyé) !');
+                
+            }
+        })
+        //PARTIE B
+        //Verification si la page est entierement charge
+        window.addEventListener('DOMContentLoaded', function (){
+            console.log('Page entièrement chargée et prête pour le DOM !');
+        })
+        
+    </script>
+</body>
+</html>

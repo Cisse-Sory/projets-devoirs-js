@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 2</title>
+</head>
+<body>
+    <button id="btn-magique">Bouton magique</button>
+    <p id="message"></p>
+    
+    <script>
+        
+        const btn = document.querySelector('#btn-magique');
+        const msg = document.querySelector('#message');
+        
+        btn.addEventListener('click',function(){
+            msg.textContent = "Le bouton a été cliqué à l'instant.";
+            
+            //Le défi
+            setTimeout(() =>{
+                msg.textContent = "";
+            },3000);
+        })
+    </script>
+</body>
+</html>

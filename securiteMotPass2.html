@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Securite mot de pass exo 2</title>
+</head>
+<body>
+    <script>
+        //Declaration des variables globale
+        let motDePasse = "MonSuperMDP123";
+        
+        //Verification de la longueur du mot de passe
+        function verifierLongueur(mdp){
+            const LONGUEUR_MIN = 8;
+            if (mdp.length >= LONGUEUR_MIN) {
+                return true;
+            }else{
+                console.log("Erreur, la longueur minimale du mot de passe n'est pas atteint");
+            }
+        }
+        
+        //Verification si le mot de passe contient au moins un chiffre
+        
+        function verifierContientChiffre(mdp) {
+            if (!/[0-9]/.test(mdp)) {
+                console.log("Erreur: le mot de passe doit contenir au moins un chiffre");
+            }else{
+                return true;
+            }
+        }
+        
+        //Verification de mot de passe interdit
+        function VerifierInterdit(mdp, motInterdit) {
+            if (mdp !== motInterdit) {
+                return true;
+            }else{
+                console.log("Erreur: ce mot de passe n'est pas permis");
+                
+            }
+        }
+        
+        //Validation de mot de passe
+        function validerMotDePasse(mdpAChecker) {
+            
+            
+        }
+        
+        
+    </script>
+    
+</body>
+</html>

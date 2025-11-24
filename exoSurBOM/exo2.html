@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 2</title>
+</head>
+<body>
+    
+    <!-- js -->
+    <script>
+        //a-Declaration de la variable
+        let phrase = "le dOm est un pont vers le web interactif.";
+        // b.i-netoyage
+        let phraseNettoyee = phrase.trim().toLowerCase();
+        
+        // Mettre la première lettre en majuscule
+        phraseNettoyee = phraseNettoyee.charAt(0).toUpperCase() + phraseNettoyee.slice(1);
+        console.log(phraseNettoyee);
+        
+        // Remplacement de "dom" par "DOM" correctement
+        phraseNetoyee = phraseNettoyee.replace("dOm","DOM");
+        console.log(phraseNetoyee);
+        
+        
+        // b.ii-Verifier si contient le pont
+        let contientMot = phraseNetoyee.includes("pont");
+        console.log(contientMot);
+        
+        // c. Défi : Extraire le mot "interactif"
+        
+        
+    </script>
+    
+</body>
+</html>

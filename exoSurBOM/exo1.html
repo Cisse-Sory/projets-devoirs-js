@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 1</title>
+    <link rel="stylesheet" href="exo1.css">
+</head>
+<body>
+    <p id="paragraphe-style">Mon paragraphe</p>
+    <button id="btn-changer-couleur">Changer la couleur</button>
+    
+    <!-- Code JS -->
+    <script>
+        //selection du bouton par son id
+        let btn = document.getElementById('btn-changer-couleur');
+        const root = document.documentElement;
+        
+        //PARTIE A (BOM)
+        btn.addEventListener("click", function (){
+           const width = window.innerWidth;
+           const height = window.innerHeight;
+           
+           alert(`La largeur de la fenetre est : ${width}px \nLa hauteur de la fenetre est: ${height}px`);
+           
+           //PARTIE B (BOM)
+           root.style.setProperty("--couleur-primaire","red");
+        });
+        
+        
+        
+    </script>
+</body>
+</html>

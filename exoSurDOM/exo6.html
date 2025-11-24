@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 6</title>
+    <link rel="stylesheet" href="exo6.css">
+</head>
+<body>
+    <div id="parent">
+        <button id="enfant">Cliquez-moi</button>
+    </div>
+    
+    <button id="btn-test">Bouton Test</button>
+    <button id="btn-desactiver">Désactiver Alerte</button>
+    
+    <!-- Le js -->
+    <script>
+        // Partie A (Propagation)
+        //Declaration des variables
+        const parent = document.getElementById('parent');
+        const btnEnfant = document.getElementById('enfant');
+        
+        //Ecouteur de click sur le parent
+        parent.addEventListener("click", () => {
+            console.log("Click sur le Parent");
+        });
+        
+        // Ecouteur de click sur l'enfant
+        enfant.addEventListener("click", () => {
+            console.log("Click sur l'Enfant");
+        });
+        
+        
+        
+        // Pour empêcher la propagation
+        /*
+        enfant.addEventListener("click", (event) => {
+            console.log("Click sur l'Enfant");
+            event.stopPropagation(); // Empêche la propagation vers le parent
+        });
+       
+        */
+        
+        // Partie B : Suppression d'écouteur
+        
+        // Fonction qui affiche une alerte
+        function alerteMessage() {
+            alert("Alerte !");
+        }
+        
+        const btnTest = document.getElementById("btn-test");
+        const btnDesactiver = document.getElementById("btn-desactiver");
+        
+        // Ajouter l'écouteur sur le bouton test
+        btnTest.addEventListener("click", alerteMessage);
+        
+        // Bouton pour désactiver l'écouteur
+        btnDesactiver.addEventListener("click", () => {
+            btnTest.removeEventListener("click", alerteMessage);
+            console.log("Alerte désactivée !");
+        });
+    </script>
+</body>
+</html>
