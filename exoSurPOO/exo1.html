@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 1</title>
+</head>
+<body>
+    
+    <!-- Le js -->
+    <script>
+        const TVA = 0.2;
+        //1.Declaration de l'objet lateral
+        const produit = {
+            nom : "Clavier Mecanique",
+            prix : 85.50,
+            disponible : true, 
+        };
+        
+        //2.Definition de la methode
+        function calculePrixTTC(prix) {
+            let montantTTC = prix + prix*TVA;
+            return montantTTC;
+        }
+        
+        //3.Affichage des cles de l'objet
+        console.log("Les clés de l'objet produit: \n", Object.keys(produit));
+        
+        //3.Affichage des valeurs de l'objet
+        console.log("Les valeurs de l'objet produit: \n", Object.values(produit));
+        
+        //4.Appelle a la fonction
+        let prixTTC = calculePrixTTC(produit.prix);
+        console.log("Le prixTTC est : ",prixTTC);
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>

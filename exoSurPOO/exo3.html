@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 3</title>
+</head>
+<body>
+    <!-- Le js -->
+    <script>
+        class Livre {
+            constructor(titre, auteur) {
+                this.titre = titre;
+                this.auteur = auteur;
+            }
+            
+            afficherDescription(){
+                console.log("Livre " + this.titre + " a été écrit par " + this.auteur);
+            }  
+        }
+        
+        //2.Nouvelle classe
+        class RomanPolicier extends Livre{
+            constructor(titre,auteur,personnagePrincipal){
+                super(titre, auteur);
+                this.personnagePrincipal = personnagePrincipal;
+            }
+            
+            afficherGenre(){
+                console.log("Ceci est un roman policier dons le héros est " + this.personnagePrincipal + ".");
+            }
+        }
+        
+        livre1 = new Livre("Doc.JavaScript","Sory Cisse")
+        romanPolicier1 = new RomanPolicier(livre1.titre,livre1.auteur,"Benza");
+        
+        let l1 = livre1.afficherDescription()
+        let r1 = romanPolicier1.afficherGenre();
+        
+        console.log(l1);  
+        console.log(r1);
+        
+    </script>
+</body>
+</html>

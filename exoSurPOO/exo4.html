@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 4</title>
+</head>
+<body>
+    <!-- Le js -->
+    <script>
+        //1.Definition de la classe CompteBancaire
+        class CompteBancaire{
+            //2-propriété privée
+            #solde;
+            
+            //Le constructeur
+            constructor(){
+                this.#solde = 0;
+            }
+            
+            //3.a - Creation de la methode deposer()
+            deposer(montant){
+                if (montant > 0) {
+                    this.#solde += montant;
+                    console.log(montant + "f déposés avec succès.");
+                    
+                }else{
+                    console.log("Le montant entrer est invalide !");
+                }
+            }
+            
+            //3.b- Creation de la methode getSolde()
+            getSolde(){
+                return this.#solde;
+            }
+        }
+        
+        //4.a- Creation d'instance monCompte
+        monCompte = new CompteBancaire();
+        
+        //4.b- Appelle monCompte.deposer()
+        monCompte.deposer(150);
+        
+        //4.c- Appelle de la methode getSolde()
+        console.log("Le nouveau solde est: ", monCompte.getSolde());
+        
+        //4.d- Notation
+        // console.log("Erreur d'encapsulation", monCompte.#solde);
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo 2</title>
+</head>
+<body>
+    <!-- Le js -->
+    <script>
+        //1.Creation de la class Livre
+        class Livre{
+            constructor(titre, auteur){
+                this.titre = titre;
+                this.auteur = auteur;
+            }
+            
+            afficheDescription(){
+                return console.log("Le livre " +this.titre+ " a été écrit par " + this.auteur);
+            }
+        }
+        
+        livre1 = new Livre("Le petit prince","Antoine de Saint-Exupéry");
+        livre2 = new Livre("Crapaud brousse","Thierno Monenembo");
+        
+        let l1 = livre1.afficheDescription();
+        let l2 = livre2.afficheDescription();
+        
+        console.log(l1);
+        console.log(l2);
+        
+        
+    </script>
+</body>
+</html>
